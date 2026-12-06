@@ -16,7 +16,11 @@ The project uses a Pi Pico board, the source code for it will be placed here lat
 
 # Optional End Panel
 
+If you're using the project via USB Serial, then this can serve as an optional front panel.
+
 <img src="rear-panel/rear-panel-render.png" width="50%">
+
+If you're planning to use the TFT and buttons (see further below) then this end panel is at the rear : )
 
 # PCB Files
 
