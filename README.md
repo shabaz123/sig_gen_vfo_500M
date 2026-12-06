@@ -4,6 +4,8 @@ This repository contains the files to create a signal generator / VFO board. The
 
 The project uses a Pi Pico board, the source code for it will be placed here later after some more testing.
 
+<img src="misc/connectors-render.png" width="100%">
+
 # Printable Circuit Diagram
 
 [Click here to download the PDF schematic](https://raw.githubusercontent.com/shabaz123/sig_gen_vfo_500M/main/vfo-mainboard/vfo-schematic.pdf)
