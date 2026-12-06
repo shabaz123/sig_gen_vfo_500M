@@ -1,5 +1,7 @@
 # 10 kHz - 500 MHz Signal Generator / VFO
 
+This repository contains the files to create a signal generator / VFO board. The project can be operated via USB Serial, or with a Display/Buttons Board.
+
 # Main Board
 
 [Click here to download the PDF schematic](https://raw.githubusercontent.com/shabaz123/sig_gen_vfo_500M/main/vfo-mainboard/vfo-schematic.pdf)
