@@ -1,6 +1,18 @@
 # 10 kHz - 500 MHz Signal Generator / VFO
 
-Main Board Gerber Files
+# Main Board
+
+[Click here to download the PDF schematic](https://raw.githubusercontent.com/shabaz123/sig_gen_vfo_500M/main/vfo-mainboard/vfo-schematic.pdf)
+
+<img src="vfo-mainboard/vfo-board-render.png" width="50%">
+
+<img src="vfo-mainboard/vfo-schematic.png" width="50%">
+
+# PCB Files
+
+[Click here to download the Main Board Gerber zip file](https://raw.githubusercontent.com/shabaz123/sig_gen_vfo_500M/main/vfo-mainboard/vfo_mainboard_rev1_gerbers.zip)
+
+[Click here to download an end panel PCB with connector holes](https://raw.githubusercontent.com/shabaz123/sig_gen_vfo_500M/main/rear-panel/vfo_rear_gerber_rev1.zip)
 
 
 # Parts List
