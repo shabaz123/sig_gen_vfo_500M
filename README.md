@@ -14,6 +14,10 @@ The project uses a Pi Pico board, the source code for it will be placed here lat
 
 <img src="vfo-mainboard/vfo-schematic.png" width="50%">
 
+# Optional End Panel
+
+<img src="rear-panel/rear-panel-render.pngg" width="50%">
+
 # PCB Files
 
 Upload the following files to any PCB manufacturer. At a minimum, the Main Board is needed, which will allow control via USB Serial. 
