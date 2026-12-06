@@ -1,10 +1,14 @@
 # 10 kHz - 500 MHz Signal Generator / VFO
 
-This repository contains the files to create a signal generator / VFO board. The project can be operated via USB Serial, or with a Display/Buttons Board.
+This repository contains the files to create a signal generator / VFO board. The project can be operated via USB Serial, or by adding a TFT screen and buttons.
 
-# Main Board
+The project uses a Pi Pico board, the source code for it will be placed here later after some more testing.
+
+# Printable Circuit Diagram
 
 [Click here to download the PDF schematic](https://raw.githubusercontent.com/shabaz123/sig_gen_vfo_500M/main/vfo-mainboard/vfo-schematic.pdf)
+
+# Main Board
 
 <img src="vfo-mainboard/vfo-board-render.png" width="50%">
 
@@ -12,9 +16,15 @@ This repository contains the files to create a signal generator / VFO board. The
 
 # PCB Files
 
+Upload the following files to any PCB manufacturer. At a minimum, the Main Board is needed, which will allow control via USB Serial. 
+
+Add the end panel to the order, if you wish to fit the project in a Hammond 1593W enclosure.
+
 [Click here to download the Main Board Gerber zip file](https://raw.githubusercontent.com/shabaz123/sig_gen_vfo_500M/main/vfo-mainboard/vfo_mainboard_rev1_gerbers.zip)
 
 [Click here to download an end panel PCB with connector holes](https://raw.githubusercontent.com/shabaz123/sig_gen_vfo_500M/main/rear-panel/vfo_rear_gerber_rev1.zip)
+
+If you wish to use a TFT and buttons, then refer to the [display_284x76 repository](https://github.com/shabaz123/display_284x76).
 
 
 # Parts List
