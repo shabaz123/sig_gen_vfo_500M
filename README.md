@@ -30,7 +30,7 @@ Add the end panel to the order, if you wish to fit the project in a Hammond 1593
 
 [Click here to download the Main Board Gerber zip file](https://raw.githubusercontent.com/shabaz123/sig_gen_vfo_500M/main/vfo-mainboard/vfo_mainboard_rev1_gerbers.zip)
 
-[Click here to download an end panel PCB with connector holes](https://raw.githubusercontent.com/shabaz123/sig_gen_vfo_500M/main/rear-panel/vfo_rear_gerber_rev1.zip)
+[Click here to download the optional end panel PCB Gerber zip file](https://raw.githubusercontent.com/shabaz123/sig_gen_vfo_500M/main/rear-panel/vfo_rear_gerber_rev1.zip)
 
 If you wish to use a TFT and buttons, then refer to the [display_284x76 repository](https://github.com/shabaz123/display_284x76).
 
