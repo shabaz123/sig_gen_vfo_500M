@@ -16,7 +16,7 @@ The project uses a Pi Pico board, the source code for it will be placed here lat
 
 # Optional End Panel
 
-<img src="rear-panel/rear-panel-render.pngg" width="50%">
+<img src="rear-panel/rear-panel-render.png" width="50%">
 
 # PCB Files
 
