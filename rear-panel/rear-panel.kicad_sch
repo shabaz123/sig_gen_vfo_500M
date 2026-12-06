@@ -1,0 +1,35 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "b1271997-e614-4f46-9edd-73aa55d0b94d")
+	(paper "A5")
+	(lib_symbols)
+	(text "Rear Panel for Hammond 1593W\nwith holes for VFO project"
+		(exclude_from_sim no)
+		(at 92.964 112.522 0)
+		(effects
+			(font
+				(size 3.81 3.81)
+			)
+			(justify left)
+		)
+		(uuid "3a187d56-ecb4-4a60-acd2-046bf7669612")
+	)
+	(text "1"
+		(exclude_from_sim no)
+		(at 184.15 129.794 0)
+		(effects
+			(font
+				(size 3.81 3.81)
+			)
+		)
+		(uuid "85ba6575-bc2b-49a7-91b4-90a7550d0d2b")
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
