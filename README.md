@@ -4,7 +4,7 @@ This repository contains the files to create a signal generator / VFO board. The
 
 The project uses a Pi Pico board, the source code for it will be placed here later after some more testing.
 
-<img src="misc/connectors-render.png" width="100%">
+<img src="misc/connectors-render.png" width="60%">
 
 # Printable Circuit Diagram
 
