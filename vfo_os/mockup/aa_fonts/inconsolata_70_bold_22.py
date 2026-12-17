@@ -1,0 +1,234 @@
+# Generated from Inconsolata-70-Bold.ttf, 30px. See source font license.
+# Glyph tuple: offset, codepoint, width, height, advance, x_offset, y_offset
+# Offsets are relative to the pen position and baseline (positive Y down).
+ASCENT = 22
+DESCENT = 5
+BITMAP = bytes.fromhex(
+    "2e0fc7f0fc3f0fc3f0f82e0b82e0b42d000000002e1fd7f4b8bcbef2fbcbef2f"
+    "7cbde1e7878e1e02e2e00b8b802d2e00f4b403d3d1fffff7ffffc1f1f407c7c0"
+    "1f1f00787c02e6f57ffffaffffd0b4b803d2d00f4f403c3d00f0f00000f0000f"
+    "0006fe02fffc7ef7cbcf14b8f00bcf007ef002ff000bfe001ff800fbd00f2e00"
+    "f2e00f2e30f3ebefbd7fff80bf9000f0000f001f40b8ff43d79e1e2d38b4b4e7"
+    "c1e7ad03fdf007e780003d0001e0000b40003cb802ebf80f78f079e2c2d78b1e"
+    "0e3cb42fe3c02e0001f8001ffc00f9f407d2e01f0b803d3d00b9f001ff8003fc"
+    "002fe001ffc00fdf8d7d2fbdf43fd7d0bf1f42f83faff47ffbe07f4600befbef"
+    "7de78e0018007d01fd07f40fd01f803f407e007d00bc00bc00fc00fc00fc00bc"
+    "00bc007d003e002f401f800bd003f401fd007d001824007d00bf401fd00be002"
+    "f401f800bc007d007e003e003e003f003e003e007e00bd00fc01f802f40be01f"
+    "c0bf40bd00200002f4002f4002f00a1f18fefbdffffe1bfd407f800ffd02f7f0"
+    "7e1f87d0f408050001a0001f0001f0001f0001f00aafa9ffffeffffe01f0001f"
+    "0001f0001f0001f0001e0fe3f8be0f47c2e1f024006aaafffbffc0291fd7f4b8"
+    "00064000bd000fc001f8002f4003f0007e000bd000fc001f8002f4003f0007e0"
+    "00bd000fc001f8002f0003e0007d000bc00068000006f801ffe03faf47d0f8bc"
+    "0bcf80bdf81fdf83fdf8bbef5e3efbc3eff43dfe07dfc07dbc0bc7d0f83faf41"
+    "ffe006f80001f42fd7ff5ffd25f407d01f407d01f407d01f407d01f407d01f40"
+    "7d01f407d01f4006f802fff07faf8f80fc240bc000bd000bc000fc001f8002f4"
+    "007e000bd002f8007f000fd002f8007faa9bfffdbfffd00bf80fff87e7f4507e"
+    "000f8003e001f406f807fc01ff8002f4003f000bc002f000bcc03ebe7f5fff81"
+    "bf80000f4001f4003f4007f400ff401ff403ff407df40f9f41f1f43e1f47d1f4"
+    "feafaffffffffff001f4001f4001f4001f402fff82fff83faa43e0003e0003e0"
+    "003efd03fff47e6fc280bd0007d0007d0007d0007d0407d780fcbeaf83fff00b"
+    "f80001fe00bff81feb82f4203e0007d000bc000bdb90bfff4bfaf8bd0bcbc07d"
+    "bc07dbc07d7d07d3e0bc2faf80fff002f800bfffeffff6aafc007e002f400fc0"
+    "03e001f400bd003f001f8007d002f400fc003e001f400bd003f000f80006f801"
+    "fff03faf87e0fc7d0bc7d0bc3e0f81faf40bfd01ffe03f6f8bd0fcbc0bdf807d"
+    "f807dbd0bd7fafc2fff40bf90006f801ffe03faf4bd0f8bc0bcf807cf807dbc0"
+    "7dbd07d7fafd2fffd07fbc000bc000bc000f8202f47ebf07ffd01be4002e1fd7"
+    "f4b40000000000000b47f5fd2e002e1fd7f4b40000000000000b87f5fe2f87d1"
+    "f0f8bc09000000140002e0007f800bf801bf401fe002fd001fc0003f80002fd0"
+    "002fe0001fe0000ff4000be00007800005aaaa9ffffeffffe000000000000000"
+    "00000ffffeffffeaaaa980000f4000fe0007f9000bf4001fe0002fd000be001f"
+    "e00bf406fd01fe00bf400fd000e00008000006f901fff47faf8780bc0407d000"
+    "7d000bc000f8002f4007d000f8000f4001f4001f40000000000000a4002fc002"
+    "fc001f4000be401fff40fd6f07c02d2d00b8f06fe7c3ff9e2f6e78f479e3d2e7"
+    "8f4b9f2e7e7c7ff8f4bee2e00007d0000be5a00fffc00bf90000780001f0000b"
+    "c0003f4000fe0007f8002ff000fbd003df801f2e00bc7c03e1f40f97e07fff82"
+    "ffff0f807d3e01f9f403ebd00bc0fff80ffff4febf8f80fcf80bcf80bcf80fcf"
+    "abf8fffe0ffff4f81fcf807df807ef803ef807ef80bdfeafcffff4fff90000bf"
+    "800fffc0bfaf87f01e2f4020fc0003e0001f80007e0001f40007e0001f80003e"
+    "0000fc0002f40107f02c0bfaf80fffc00bf800ffe40fffe0febf4f81f8f80bdf"
+    "807df803ef803ef803ef803ef803ef803ef803ef807df80bcf81f8febf4fffd0"
+    "ffe400ffffdffffdfeaa9fc000fc000fc000fc000feaa0ffff0ffff0fc000fc0"
+    "00fc000fc000fc000fc000feaa9ffffdffffd0bfffdbfffdbeaa9bc000bc000b"
+    "c000bc000beaa0bfff0bfff0bc000bc000bc000bc000bc000bc000bc000bc000"
+    "bc000000bf401fff80feaf47e02d2f0050f80007e0001f40007d0001f42a97d0"
+    "ff9f43fe7e00b8f802e2f00b87e03e0febf81fffd00bf800f807ef807df807df"
+    "807df807df807df807dfeabdffffdffffdf807df807df807df807df807df807d"
+    "f807df807df807d07fff9fffe6bfa40bc002f000bc002f000bc002f000bc002f"
+    "000bc002f000bc002f000bc06bfa5fffe7fff80bffe0bffe06bf9003e0003e00"
+    "03e0003e0003e0003e0003e0003e0003e0003e0007e0107d0a0bd0fffc0fff40"
+    "2f9000f807ef80fcf82f4f83f0f8bd0f9f80faf40ffe00ffd00fff00fff40fdf"
+    "80f8bd0f87e0f83f0f81f8f80fcf80bdf807f0bd000bc000bc000bc000bc000b"
+    "c000bc000bc000bc000bc000bc000bc000bc000bc000bc000bc000beaa9bfffd"
+    "bfffd07d00b9f803e7f01f9fd0be7f83f9ff1fe7fdbb9fbbee7dfeb9f2f6e7c7"
+    "8b9f0d2e7c10b9f002e7c00b9f002e7c00b9f002e7c00b80f803efd03efe03ef"
+    "f03eff43eff83effc3efbd3ef6f3ef5f7ef4fbef4bfef47fef43fef42fef41fe"
+    "f40bef407ef403e001fe002fff41febe0bd0bd3e01f9f803e7d00fdf403fbd00"
+    "bef402fbd00bdf403f7d00fdf403e3e01f8bd0bd1febe02fff401fe400fff90f"
+    "fff8feafcfc0bdfc07efc03efc07efc0bdfeafcffff4fff90fc000fc000fc000"
+    "fc000fc000fc000fc000fc000001be002fff01febe0bd0fc3e01f5f803e7d00f"
+    "9f403f7d00bef402f7d00bdf403f7d00f9f803e3e01f4bd0bd1febe02fff402f"
+    "f4001f00007d0000f94002ff0002fcfff90ffff4febfcfc0bdfc07dfc07dfc07"
+    "dfc0bdfeafcffff4fffd0fcbc0fc7e0fc3f0fc2f4fc1f8fc0fcfc07dfc03e006"
+    "f902fff87fafcbd024bc010bd0007e0003f8001ff8007fe0007f8001fd0007d0"
+    "007e1007db40bdfeafcbfff41bf8007ffff9ffffe6afea802f0000bc0002f000"
+    "0bc0002f0000bc0002f0000bc0002f0000bc0002f0000bc0002f0000bc0002f0"
+    "000bc000f807ef807ef807ef807ef807ef807ef807ef807ef807ef807ef807ef"
+    "807ef807ef807efc07dbd0bd7fafc2fff40bf9007d00bdf803e3e00f8bc07d2f"
+    "01f07d0bc0f83e03e0f40bc7d01f5f007db800fae002ff4007fc001ff0003f80"
+    "00bd0002f00007c000b8003db8003c7c383c7c3c7c7c7c787c7d783cbd783dbe"
+    "783dff742eefb42edbb42fdbf01fc7f01fc7f01f83e01f83e00f42e00f42e00f"
+    "01d0f807dbc0bc7d0f83e1f42f2f01fbe00bfd007fc003f8003f4007f800bfc0"
+    "0ffe01f7f02f1f43e0f87d0bcbc07df803e07d00bcf803e2f01f47d0bc0f83e0"
+    "2f1f407dbc00fbe002ff4007fc000fe0002f4000bd0002f4000bd0002f4000bd"
+    "0002f4000bd000bfffebfffdaaafd000f8002f4003f0007d000fc001f8002f40"
+    "07e000bd000fc001f4003f0007e000beaaaffffeffffe0bffebffebea9bd00bd"
+    "00bd00bd00bd00bd00bd00bd00bd00bd00bd00bd00bd00bd00bd00bd00bd00be"
+    "55bffebffe28000bc0007d0003e0002f0001f8000fc000bd0007e0003f0002f4"
+    "001f8000fc000bd0007e0003f0002f4001f8000fc000bd000640bffebffe6abe"
+    "003e003e003e003e003e003e003e003e003e003e003e003e003e003e003e003e"
+    "003e557ebffebffe03800bc00fd01ff02ff47df8bcbcf43d60282aaaa5ffffe7"
+    "ffff8018bc7d2e0f0602fe407fff41f9be0100fc0002f4005bd06fff47fffd3f"
+    "41f4f80bd7e03f4fe7fd2ffef42fdbd0fc000f8000f8000f8000f8000f8000f8"
+    "be0fbff8ffafdfd07dfc03efc03ef803ef803efc03efc03efd07dffafcfbff4f"
+    "5fd002fe01fffc3febd7e018bd004fc000f8000f8000fc000bc0007e0143fabc"
+    "1fffd06fe00001f40007d0001f40007d0001f40007d02f9f43fffd2fabf4fc0f"
+    "d3e02f5f807d7d01f5f407d7e01f4f80bd3f03f4bfbfd0ffef40bd7d06f802ff"
+    "f07faf8bd0bcfc07df807dffffdffffdf9554f8000bd0107fab81fff806f9000"
+    "2fe002ffe01feb80bc0503e0000f8007fffc1ffff017f5400f80003e0000f800"
+    "03e0000f80003e0000f80003e0000f80003e0000f80002f97c2ffff1f9fd4bc1"
+    "f42e07d0bc1f41f9bc03ffd00ff900b80002f5500bfff41ffff0f55bd7c00f5f"
+    "003d7f57f0bfff406fe400bc000bc000bc000bc000bc000bc000bcbe0beff8bf"
+    "afcbe0bdbd07dbc07dbc07dbc07dbc07dbc07dbc07dbc07dbc07dbc07d004000"
+    "bd003f400bd000400000000000ffd03ff405bd002f400bd002f400bd002f400b"
+    "d002f400bd016f95fffe7fff800018007f007f002d0000000000002ffe2ffe1a"
+    "be003e003e003e003e003e003e003e003e003e003e003e003e607ebafdfff82f"
+    "d0fc000fc000fc000fc000fc000fc000fc0bdfc1f8fc3f0fcbd0fdf80ffe00ff"
+    "f00fff40fdfc0fc7e0fc3f4fc1f8fc0bdfc07f7ff01ffc06af000bc002f000bc"
+    "002f000bc002f000bc002f000bc002f000bc002f000bc002f015be5bfffeffff"
+    "7de2e1ffefe7ebeb9f5f2f7c7c7df1f1f7c7c7df1f1f7c7c7df1f1f7c7c7df1f"
+    "1f7c7c7df1f1f0bcbe0beff8bfafcbe0bdbd07dbc07dbc07dbc07dbc07dbc07d"
+    "bc07dbc07dbc07dbc07d01fe002fff41febe0fc0bd3e01f9f403e7d00f9f403e"
+    "7d00f8f807e3f02f47fafc0bffd007f800f8be0faff8ffafcfd07dfc03efc03e"
+    "f803ef803efc03efc03efd07dffafcffff8f9bd0f8000f8000f8000f8000f800"
+    "0006f9f43ffbd2f9bf4fc0fd7e02f5f407d7d01f5f407d7d01f5f80bd3f03f4b"
+    "e6fd0ffef40be7d0001f40007d0001f40007d0001f407e2f87effe7febd7f408"
+    "7f0007e0007e0007e0007e0007e0007e0007e0007e0007e00007f90bffe7e5b9"
+    "f0087d000fe401ffd00bfd001fc002f600bef9bfbfff46fe4006e0007d000bd0"
+    "00bd00bfff8bfff86bea40bd000bc000bc000bc000bc000bc000bd000bd0407f"
+    "ac03ffd01be4bc0bcfc0bcfc0bcfc0bcfc0bcfc0bcfc0bcfc0bcfc0bcbc0bcbd"
+    "1fc7fbfc3ffbc1bd7df803efc03dbc07d7d07c3e0b82f0f41f0f01f5f00fae00"
+    "bfd007fc003f8003f4002f00b8007ee001f7c387df1f1e7c7c78f6f5e3dbeb8b"
+    "7bad2eefb4bf6fc1fcbf07f1fc0f87e03e0f80f80bc7d0f83e1f01f7e00ffd00"
+    "7f8003f4003f400bfc00ffd02f7f03e1f8bd0bcf807e3e00f4bc07d1f41f03e0"
+    "b80f82e02f0f407d7c00fae002ff4007fd000ff0002f80007d0001f000078004"
+    "2e003af001ff8002f80000bfffcbfffc6aaf8003f000bd000fc002f4007e000f"
+    "c002f4003f000beaa9ffffeffffe006f80bfe03f541f400bc002f000bc002f00"
+    "0bc003e00af403f800ff0007e000bc002f000bc002f000bc002f000bd001fe50"
+    "2ff801bebefbefbefbefbefbefbefbefbefbefbefbefbe402ff4057f0007d001"
+    "f4007d001f4007d000f8003e0007e400bf007fc02f000f8007e001f8007e000f"
+    "8007e001f416fd0bfe02f9001f9047ffbd7effd142f4"
+)
+GLYPHS = {
+    32: (0, 32, 0, 0, 11, 0, 0),
+    33: (0, 33, 5, 20, 11, 3, -20),
+    34: (25, 34, 7, 8, 11, 2, -20),
+    35: (39, 35, 11, 19, 11, 0, -19),
+    36: (92, 36, 10, 22, 11, 1, -20),
+    37: (147, 37, 11, 19, 11, 0, -19),
+    38: (200, 38, 11, 19, 11, 0, -19),
+    39: (253, 39, 3, 8, 11, 4, -20),
+    40: (259, 40, 8, 25, 11, 2, -22),
+    41: (309, 41, 8, 25, 11, 2, -22),
+    42: (359, 42, 10, 13, 11, 1, -16),
+    43: (392, 43, 10, 13, 11, 1, -16),
+    44: (425, 44, 5, 9, 11, 3, -4),
+    45: (437, 45, 7, 3, 11, 2, -11),
+    46: (443, 46, 5, 4, 11, 3, -4),
+    47: (448, 47, 10, 21, 11, 1, -20),
+    48: (501, 48, 10, 19, 11, 1, -19),
+    49: (549, 49, 7, 19, 11, 1, -19),
+    50: (583, 50, 10, 19, 11, 1, -19),
+    51: (631, 51, 9, 19, 11, 1, -19),
+    52: (674, 52, 10, 19, 11, 1, -19),
+    53: (722, 53, 10, 19, 11, 1, -19),
+    54: (770, 54, 10, 19, 11, 1, -19),
+    55: (818, 55, 9, 19, 11, 1, -19),
+    56: (861, 56, 10, 19, 11, 1, -19),
+    57: (909, 57, 10, 19, 11, 1, -19),
+    58: (957, 58, 5, 13, 11, 3, -13),
+    59: (974, 59, 5, 18, 11, 3, -13),
+    60: (997, 60, 11, 16, 11, 0, -17),
+    61: (1041, 61, 10, 10, 11, 1, -14),
+    62: (1066, 62, 10, 16, 11, 1, -17),
+    63: (1106, 63, 10, 20, 11, 1, -20),
+    64: (1156, 64, 11, 19, 11, 0, -19),
+    65: (1209, 65, 11, 19, 11, 0, -19),
+    66: (1262, 66, 10, 19, 11, 1, -19),
+    67: (1310, 67, 11, 19, 11, 0, -19),
+    68: (1363, 68, 10, 19, 11, 1, -19),
+    69: (1411, 69, 10, 19, 11, 1, -19),
+    70: (1459, 70, 10, 19, 11, 1, -19),
+    71: (1507, 71, 11, 19, 11, 0, -19),
+    72: (1560, 72, 10, 19, 11, 1, -19),
+    73: (1608, 73, 9, 19, 11, 1, -19),
+    74: (1651, 74, 10, 19, 11, 1, -19),
+    75: (1699, 75, 10, 19, 11, 1, -19),
+    76: (1747, 76, 10, 19, 11, 1, -19),
+    77: (1795, 77, 11, 19, 11, 0, -19),
+    78: (1848, 78, 10, 19, 11, 1, -19),
+    79: (1896, 79, 11, 19, 11, 0, -19),
+    80: (1949, 80, 10, 19, 11, 1, -19),
+    81: (1997, 81, 11, 24, 11, 0, -19),
+    82: (2063, 82, 10, 19, 11, 1, -19),
+    83: (2111, 83, 10, 19, 11, 1, -19),
+    84: (2159, 84, 11, 19, 11, 0, -19),
+    85: (2212, 85, 10, 19, 11, 1, -19),
+    86: (2260, 86, 11, 19, 11, 0, -19),
+    87: (2313, 87, 12, 19, 11, 0, -19),
+    88: (2370, 88, 10, 19, 11, 1, -19),
+    89: (2418, 89, 11, 19, 11, 0, -19),
+    90: (2471, 90, 10, 19, 11, 1, -19),
+    91: (2519, 91, 8, 23, 11, 2, -20),
+    92: (2565, 92, 10, 21, 11, 1, -20),
+    93: (2618, 93, 8, 23, 11, 2, -20),
+    94: (2664, 94, 8, 9, 11, 2, -19),
+    95: (2682, 95, 11, 3, 11, 0, 0),
+    96: (2691, 96, 4, 6, 11, 3, -21),
+    97: (2697, 97, 11, 14, 11, 0, -14),
+    98: (2736, 98, 10, 20, 11, 1, -20),
+    99: (2786, 99, 10, 14, 11, 1, -14),
+    100: (2821, 100, 11, 20, 11, 0, -20),
+    101: (2876, 101, 10, 14, 11, 1, -14),
+    102: (2911, 102, 11, 20, 11, 0, -20),
+    103: (2966, 103, 11, 19, 11, 0, -14),
+    104: (3019, 104, 10, 20, 11, 1, -20),
+    105: (3069, 105, 9, 21, 11, 1, -21),
+    106: (3117, 106, 8, 26, 11, 1, -21),
+    107: (3169, 107, 10, 20, 11, 1, -20),
+    108: (3219, 108, 9, 20, 11, 1, -20),
+    109: (3264, 109, 11, 14, 11, 0, -14),
+    110: (3303, 110, 10, 14, 11, 1, -14),
+    111: (3338, 111, 11, 14, 11, 0, -14),
+    112: (3377, 112, 10, 19, 11, 1, -14),
+    113: (3425, 113, 11, 19, 11, 0, -14),
+    114: (3478, 114, 10, 14, 11, 1, -14),
+    115: (3513, 115, 9, 14, 11, 1, -14),
+    116: (3545, 116, 10, 18, 11, 1, -18),
+    117: (3590, 117, 10, 14, 11, 1, -14),
+    118: (3625, 118, 10, 14, 11, 1, -14),
+    119: (3660, 119, 11, 14, 11, 0, -14),
+    120: (3699, 120, 10, 14, 11, 1, -14),
+    121: (3734, 121, 11, 19, 11, 0, -14),
+    122: (3787, 122, 10, 14, 11, 1, -14),
+    123: (3822, 123, 9, 24, 11, 1, -21),
+    124: (3876, 124, 3, 24, 11, 4, -19),
+    125: (3894, 125, 9, 24, 11, 1, -21),
+    126: (3948, 126, 10, 4, 11, 1, -12),
+}
+
+def pixels(char):
+    """Return rows of coverage values 0..3 for one character."""
+    off, cp, w, h, advance, x, y = GLYPHS[ord(char)]
+    return [[(BITMAP[off + (i >> 2)] >> (6 - 2*(i & 3))) & 3
+             for i in range(row*w, (row+1)*w)] for row in range(h)]
