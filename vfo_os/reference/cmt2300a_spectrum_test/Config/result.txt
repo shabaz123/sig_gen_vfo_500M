@@ -1,0 +1,8 @@
+
+Pinging www.hoperf.cn [119.23.60.86] with 32 bytes of data:
+Reply from 119.23.60.86: bytes=32 time=220ms TTL=45
+
+Ping statistics for 119.23.60.86:
+    Packets: Sent = 1, Received = 1, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 220ms, Maximum = 220ms, Average = 220ms
