@@ -2,7 +2,7 @@
 
 This repository contains the files to create a signal generator / VFO board. The project can be operated via USB Serial, or by adding a TFT screen and buttons.
 
-The project uses a Pi Pico board, the source code for it will be placed here later after some more testing.
+The project uses a Pi Pico board, the source code for that is in the vfo_os folder.
 
 <img src="misc/connectors-render.png" width="60%">
 
