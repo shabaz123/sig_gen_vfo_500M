@@ -11,7 +11,7 @@ Currently, the project can be used with a Pi Pico. If there is no other hardware
 
 An Si5351A board can be attached, and/or a 433 MHz CMT2300A board. Together, these boards provide signal generation capability from about 10 kHz to just over 500 MHz (with a few gaps).
 
-A TFT and rotary encoder and push-buttons can be attached to the project oo.
+A TFT and rotary encoder and push-buttons can be attached to the project too.
 
 
 # Notes
