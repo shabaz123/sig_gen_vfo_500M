@@ -62,7 +62,10 @@ If you wish to use a TFT and buttons, then refer to the [display_284x76 reposito
 | U4                       | 1   | LM7805             | TO-220 5V Regulator                                         |
 | U5                       | 1   | 74LVC1G126         | SOT23-5 Buffer                                              |
 | U6                       | 1   | Si5351A            | Si5351A Module, e.g. from Adafruit                          |
-| n/a                      | 1   | 8-way IDC Cable    | Male-to-Female IDC Cable 2x4 pin                            |
+| n/a                      | 1   | 8-way IDC Cable    | Male-to-Female IDC Cable 2x4 pin, or 10-way DIL header      |
 | n/a                      | 1   | 1593W              | Hammond Enclosure                                           |
+| n/a                      | 3   | No.4 × 1/4inch     | 2.8 or 2.9mm x 6 or 6.35 mm Self Tap Pan Head Screws        |
 
+NOTE: For the expansion port, a 10-way (2x5) DIL header will fit, otherwise, possibly an 8-way (2x4) IDC cable could be used but they are harder to find.
 
+NOTE2: The #4-1/4" or 2.8 or 2.9 mm screws (6 or 6.35 mm long) are needed to screw the main PCB into the Hammond enclosure (these are not supplied with the enclosure).
