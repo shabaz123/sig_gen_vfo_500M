@@ -32,8 +32,8 @@ public:
     static void gpio_set(int pin, bool level);
     static bool gpio_get(int pin);
 
-    // Backlight PWM
-    static void pwm_init(int pin, uint32_t freq_hz = 2000);
+    // Backlight PWM (100 Hz default so period >> TLV62569DBV ~800 us soft-start)
+    static void pwm_init(int pin, uint32_t freq_hz = 100);
     static void pwm_set_duty(int pin, uint8_t percent);
 
     // Delays

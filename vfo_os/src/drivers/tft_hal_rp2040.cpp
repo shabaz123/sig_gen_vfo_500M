@@ -126,28 +126,46 @@ bool Hal::gpio_get(int pin) {
     return false;
 }
 
+namespace {
+
+constexpr uint16_t PWM_PERIOD_COUNTS   = 10000; // Counter runs 0..9999 (10,000 ticks/cycle)
+constexpr uint16_t PWM_WRAP            = PWM_PERIOD_COUNTS - 1;
+// TLV62569DBV buck EN dimming compensation at 100 Hz (10 ms period, 1 tick = 1 us):
+// Internal soft-start (~800 us typ) consumes the first ~1 ms of each EN=HIGH pulse
+// before Vout reaches the ~3.1 V TFT LED forward voltage.
+constexpr uint32_t PWM_DEADTIME_COUNTS = 1000;
+
+} // namespace
+
 void Hal::pwm_init(int pin, uint32_t freq_hz) {
-    if (pin < 0) return;
+    if (pin < 0 || freq_hz == 0) return;
     gpio_set_function(pin, GPIO_FUNC_PWM);
     uint slice_num = pwm_gpio_to_slice_num(pin);
 
     uint32_t clock_freq = clock_get_hz(clk_sys);
-    uint32_t wrap = 10000;
-    float div = static_cast<float>(clock_freq) / static_cast<float>(freq_hz * wrap);
+    float div = static_cast<float>(clock_freq) /
+                static_cast<float>(freq_hz * static_cast<uint32_t>(PWM_PERIOD_COUNTS));
     if (div < 1.0f) div = 1.0f;
     if (div > 255.0f) div = 255.0f;
 
     pwm_set_clkdiv(slice_num, div);
-    pwm_set_wrap(slice_num, wrap);
-    pwm_set_gpio_level(pin, wrap);
+    pwm_set_wrap(slice_num, PWM_WRAP);
+    pwm_set_gpio_level(pin, 0);
     pwm_set_enabled(slice_num, true);
 }
 
 void Hal::pwm_set_duty(int pin, uint8_t percent) {
     if (pin < 0) return;
-    if (percent > 100) percent = 100;
-    uint32_t wrap = 10000;
-    uint32_t level = (wrap * percent) / 100;
+    uint16_t level = 0;
+    if (percent >= 100) {
+        // level = wrap + 1 (10000 > 9999) holds RP2040 PWM output continuously HIGH (glitch-free DC)
+        level = PWM_PERIOD_COUNTS;
+    } else if (percent > 0) {
+        // Offset active duty above the ~1 ms TLV62569DBV soft-start dead time
+        level = static_cast<uint16_t>(
+            PWM_DEADTIME_COUNTS +
+            ((PWM_PERIOD_COUNTS - PWM_DEADTIME_COUNTS) * static_cast<uint32_t>(percent)) / 100U);
+    }
     pwm_set_gpio_level(pin, level);
 }
 

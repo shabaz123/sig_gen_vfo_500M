@@ -5,7 +5,7 @@
 namespace vfo {
 
 // Firmware version string shown in Config and Splash
-constexpr const char* FW_VERSION_STR = "1.0.0";
+constexpr const char* FW_VERSION_STR = "1.0.1";
 
 // UI timing constants
 constexpr uint32_t VIEW_FLIP_PERIOD_MS    = 1000; // Long-press SW1 to toggle Freq/Mem View

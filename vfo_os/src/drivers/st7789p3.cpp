@@ -49,9 +49,10 @@ bool ST7789P3::init(uint8_t initial_brightness) {
 
     Hal::init_spi(config_.spi, config_.baudrate, config_.pin_sck, config_.pin_mosi, config_.pin_miso);
 
-    // Keep backlight off during GRAM init to avoid startup flash, then set brightness at end
+    // Keep backlight off during GRAM init to avoid startup flash, then set brightness at end.
+    // Use 100 Hz (10 ms period) because PIN_TFT_PWM drives a TLV62569DBV EN pin (~800 us soft-start).
     if (config_.pin_backlight >= 0) {
-        Hal::pwm_init(config_.pin_backlight, 2000);
+        Hal::pwm_init(config_.pin_backlight, 100);
         Hal::pwm_set_duty(config_.pin_backlight, 0);
     }
 
